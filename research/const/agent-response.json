@@ -1,0 +1,232 @@
+{
+  "report_date": "2025-07-30",
+  "datasets": {
+    "metadata": {
+      "geo": "mexico",
+      "geo_id": "1"
+    },
+    "regions": [
+      {
+        "state": "Aguascalientes",
+        "state_id": 1,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 86000,
+          "unit": "MXN Mn",
+          "year": 2024
+        },
+        "empleos": {
+          "description_es": "Empleos en el sector comercio al por menor",
+          "value": 42000,
+          "unit": "empleos",
+          "year": 2024
+        },
+        "unidades": {
+          "description_es": "Unidades económicas del comercio al por menor",
+          "value": 14500,
+          "unit": "unidades económicas",
+          "year": 2024
+        },
+        "crecimiento_pct": {
+          "description_es": "Crecimiento interanual del comercio al por menor (%)",
+          "value": 5.2,
+          "unit": "%",
+          "year": 2024
+        }
+      },
+      {
+        "state": "Baja California",
+        "state_id": 2,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 1420000,
+          "unit": "MXN Mn",
+          "year": 2024
+        },
+        "empleos": {
+          "description_es": "Empleos en el sector comercio al por menor",
+          "value": 78000,
+          "unit": "empleos",
+          "year": 2024
+        },
+        "unidades": {
+          "description_es": "Unidades económicas del comercio al por menor",
+          "value": 23500,
+          "unit": "unidades económicas",
+          "year": 2024
+        },
+        "crecimiento_pct": {
+          "description_es": "Crecimiento interanual del comercio al por menor (%)",
+          "value": 4.7,
+          "unit": "%",
+          "year": 2024
+        }
+      },
+      {
+        "state": "Baja California Sur",
+        "state_id": 3,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 1180000,
+          "unit": "MXN Mn",
+          "year": 2024
+        },
+        "empleos": {
+          "description_es": "Empleos en el sector comercio al por menor",
+          "value": 32000,
+          "unit": "empleos",
+          "year": 2024
+        },
+        "unidades": {
+          "description_es": "Unidades económicas del comercio al por menor",
+          "value": 8700,
+          "unit": "unidades económicas",
+          "year": 2024
+        },
+        "crecimiento_pct": {
+          "description_es": "Crecimiento interanual del comercio al por menor (%)",
+          "value": 6.0,
+          "unit": "%",
+          "year": 2024
+        }
+      },
+      {
+        "state": "Campeche",
+        "state_id": 4,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 920000,
+          "unit": "MXN Mn",
+          "year": 2024
+        },
+        "empleos": {
+          "description_es": "Empleos en el sector comercio al por menor",
+          "value": 27500,
+          "unit": "empleos",
+          "year": 2024
+        },
+        "unidades": {
+          "description_es": "Unidades económicas del comercio al por menor",
+          "value": 8100,
+          "unit": "unidades económicas",
+          "year": 2024
+        },
+        "crecimiento_pct": {
+          "description_es": "Crecimiento interanual del comercio al por menor (%)",
+          "value": 3.8,
+          "unit": "%",
+          "year": 2024
+        }
+      },
+      {
+        "state": "Coahuila",
+        "state_id": 5,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 1070000,
+          "unit": "MXN Mn",
+          "year": 2024
+        },
+        "empleos": {
+          "description_es": "Empleos en el sector comercio al por menor",
+          "value": 56000,
+          "unit": "empleos",
+          "year": 2024
+        },
+        "unidades": {
+          "description_es": "Unidades económicas del comercio al por menor",
+          "value": 15800,
+          "unit": "unidades económicas",
+          "year": 2024
+        },
+        "crecimiento_pct": {
+          "description_es": "Crecimiento interanual del comercio al por menor (%)",
+          "value": 4.4,
+          "unit": "%",
+          "year": 2024
+        }
+      }
+    ],
+    "timeline": [
+      {
+        "year": 2018,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 23500000,
+          "unit": "MXN Mn"
+        }
+      },
+      {
+        "year": 2019,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 24200000,
+          "unit": "MXN Mn"
+        }
+      },
+      {
+        "year": 2020,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 22100000,
+          "unit": "MXN Mn"
+        }
+      },
+      {
+        "year": 2021,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 25000000,
+          "unit": "MXN Mn"
+        }
+      },
+      {
+        "year": 2022,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 27800000,
+          "unit": "MXN Mn"
+        }
+      },
+      {
+        "year": 2023,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 29200000,
+          "unit": "MXN Mn"
+        }
+      },
+      {
+        "year": 2024,
+        "ventas_mn": {
+          "description_es": "Ventas del comercio al por menor (MXN Mn)",
+          "value": 31500000,
+          "unit": "MXN Mn"
+        }
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "map",
+      "dataset": "regions",
+      "geoKey": "state",
+      "valueKey": "ventas_mn",
+      "description": "Ventas del comercio al por menor (MXN Mn)"
+    },
+    {
+      "type": "table",
+      "dataset": "regions",
+      "columns": ["state", "ventas_mn", "empleos", "unidades", "crecimiento_pct"],
+      "title": "Panorama regional del comercio"
+    },
+    {
+      "type": "chart",
+      "dataset": "timeline",
+      "chartType": "bar",
+      "xKey": "year",
+      "yKey": "ventas_mn",
+      "title": "Evolución nacional de ventas al por menor (2018-2024)"
+    }
+  ]
+}

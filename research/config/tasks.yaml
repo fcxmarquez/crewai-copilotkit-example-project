@@ -1,0 +1,14 @@
+research_task:
+  description: >
+    You receive {input} from the user. If the input contains (case-insensitive)
+    the keywords "research" or "investiga":
+    - Call the tool `send_agent_response_json` with no arguments.
+    - Return ONLY the tool's output (the raw JSON string). Do NOT add any text,
+      markdown, code fences, or explanation.
+    Otherwise, do NOT call the JSON tool. Instead, emit a normal assistant message
+    using the tool `send_assistant_text` with a concise helpful reply based on {input}.
+    Keep it short and relevant.
+  expected_output: >
+    Either the raw JSON string (no formatting) when the keywords are present, or a
+    concise natural-language answer when they are not.
+  agent: researcher
